@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceMode": "generated",
-  "updatedAt": "2026-11-29T03:02:06.228Z",
+  "updatedAt": "2026-11-30T03:25:32.930Z",
   "mallScope": [
     "The Gardens Mall"
   ],
@@ -3668,11 +3668,11 @@
       "dataConfidence": "official-floor-map-coordinate"
     },
     {
-      "id": "tgm-lg-c12-lg-c12-lower-ground",
+      "id": "tgm-lg-c12-lg-c12",
       "name": "A&D ORGANIC PLANT",
       "mall": "The Gardens Mall",
       "floor": "LG",
-      "lot": "LG-C12, Lower Ground",
+      "lot": "LG-C12",
       "kind": "tenant",
       "categoryId": "12",
       "keywords": [],
