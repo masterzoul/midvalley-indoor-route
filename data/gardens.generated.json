@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceMode": "generated",
-  "updatedAt": "2026-11-30T03:25:32.930Z",
+  "updatedAt": "2026-12-02T17:26:22.250Z",
   "mallScope": [
     "The Gardens Mall"
   ],
@@ -3938,11 +3938,11 @@
       "dataConfidence": "official-floor-map-coordinate"
     },
     {
-      "id": "tgm-lg-c11-lg-c11-lower-ground",
+      "id": "tgm-lg-c11-lg-c11",
       "name": "Claire Organics",
       "mall": "The Gardens Mall",
       "floor": "LG",
-      "lot": "LG-C11, Lower Ground",
+      "lot": "LG-C11",
       "kind": "tenant",
       "categoryId": "15",
       "keywords": [],
@@ -5127,11 +5127,11 @@
       "dataConfidence": "official-floor-map-coordinate"
     },
     {
-      "id": "tgm-lg-217-lg-217-lower-ground",
+      "id": "tgm-lg-217-lg-217",
       "name": "Verrona Hills Bread & Pâtisserie",
       "mall": "The Gardens Mall",
       "floor": "LG",
-      "lot": "LG-217, Lower Ground",
+      "lot": "LG-217",
       "kind": "tenant",
       "categoryId": "23",
       "keywords": [
@@ -5312,11 +5312,11 @@
       "dataConfidence": "official-floor-map-coordinate"
     },
     {
-      "id": "tgm-lg-k03-lg-k03-lower-ground",
+      "id": "tgm-lg-k03-lg-k03",
       "name": "Yoursnackies Desserts",
       "mall": "The Gardens Mall",
       "floor": "LG",
-      "lot": "LG-K03, Lower Ground",
+      "lot": "LG-K03",
       "kind": "tenant",
       "categoryId": "25",
       "keywords": [],
