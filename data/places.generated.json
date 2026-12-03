@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-02T17:26:20.950Z",
+  "updatedAt": "2026-12-03T21:32:27.934Z",
   "mallScope": [
     "Mid Valley Megamall"
   ],
@@ -1788,18 +1788,6 @@
       "dataConfidence": "official-name-lot-category"
     },
     {
-      "id": "mvm-all-it-xpress-s-091",
-      "name": "ALL IT Xpress",
-      "mall": "Mid Valley Megamall",
-      "floor": "2",
-      "lot": "S-091",
-      "kind": "tenant",
-      "category": "IT & PHOTOGRAPHY GADGET > Computers & Gadget Accessories",
-      "keywords": [],
-      "officialUrl": "https://www.midvalley.com.my/tenant/ALLITXpress/0f883a7a-763a-46f5-9bc4-69af346918af/SHOP",
-      "dataConfidence": "official-name-lot-category"
-    },
-    {
       "id": "mvm-amarin-heavenly-thai-s-045",
       "name": "Amarin Heavenly Thai",
       "mall": "Mid Valley Megamall",
@@ -1821,6 +1809,18 @@
       "category": "BEAUTY & WELLNESS > Beauty & Hair Salon BEAUTY & WELLNESS > Cosmetic",
       "keywords": [],
       "officialUrl": "https://www.midvalley.com.my/tenant/ArtzyNails/8135c541-4463-47cc-b6a8-b3ddae0db74e/SHOP",
+      "dataConfidence": "official-name-lot-category"
+    },
+    {
+      "id": "mvm-asterspring-s-031",
+      "name": "AsterSpring",
+      "mall": "Mid Valley Megamall",
+      "floor": "2",
+      "lot": "S-031",
+      "kind": "tenant",
+      "category": "BEAUTY & WELLNESS > Beauty & Hair Salon",
+      "keywords": [],
+      "officialUrl": "https://www.midvalley.com.my/tenant/AsterSpring/1f63dba8-64ab-4a76-8932-bf5a325612bf/SHOP",
       "dataConfidence": "official-name-lot-category"
     },
     {
