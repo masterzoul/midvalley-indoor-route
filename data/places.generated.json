@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-03T21:32:27.934Z",
+  "updatedAt": "2026-12-04T11:02:43.477Z",
   "mallScope": [
     "Mid Valley Megamall"
   ],
@@ -1788,6 +1788,18 @@
       "dataConfidence": "official-name-lot-category"
     },
     {
+      "id": "mvm-all-it-xpress-s-091",
+      "name": "ALL IT Xpress",
+      "mall": "Mid Valley Megamall",
+      "floor": "2",
+      "lot": "S-091",
+      "kind": "tenant",
+      "category": "IT & PHOTOGRAPHY GADGET > Computers & Gadget Accessories",
+      "keywords": [],
+      "officialUrl": "https://www.midvalley.com.my/tenant/ALLITXpress/0f883a7a-763a-46f5-9bc4-69af346918af/SHOP",
+      "dataConfidence": "official-name-lot-category"
+    },
+    {
       "id": "mvm-amarin-heavenly-thai-s-045",
       "name": "Amarin Heavenly Thai",
       "mall": "Mid Valley Megamall",
@@ -1797,18 +1809,6 @@
       "category": "",
       "keywords": [],
       "officialUrl": "https://www.midvalley.com.my/tenant/AmarinHeavenlyThai/3a03ef38-114d-4991-bd70-0e8f0fccd1b1/SHOP",
-      "dataConfidence": "official-name-lot-category"
-    },
-    {
-      "id": "mvm-artzy-nails-s-013",
-      "name": "Artzy Nails",
-      "mall": "Mid Valley Megamall",
-      "floor": "2",
-      "lot": "S-013",
-      "kind": "tenant",
-      "category": "BEAUTY & WELLNESS > Beauty & Hair Salon BEAUTY & WELLNESS > Cosmetic",
-      "keywords": [],
-      "officialUrl": "https://www.midvalley.com.my/tenant/ArtzyNails/8135c541-4463-47cc-b6a8-b3ddae0db74e/SHOP",
       "dataConfidence": "official-name-lot-category"
     },
     {
@@ -4301,11 +4301,11 @@
       "dataConfidence": "official-name-lot-category"
     },
     {
-      "id": "mvm-zok-noodle-house-t-006c-007-tk-14-23",
+      "id": "mvm-zok-noodle-house-t-006c-007",
       "name": "Zok Noodle House",
       "mall": "Mid Valley Megamall",
       "floor": "3",
-      "lot": "T-006C,007 & TK-14 & 23",
+      "lot": "T-006C & 007",
       "kind": "tenant",
       "category": "",
       "keywords": [],
