@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-06T03:13:51.778Z",
+  "updatedAt": "2026-12-07T03:26:55.182Z",
   "mallScope": [
     "The Gardens Mall"
   ],
@@ -4133,11 +4133,11 @@
       "dataConfidence": "official-floor-map-coordinate"
     },
     {
-      "id": "tgm-lg-k09a-lg-k09a",
+      "id": "tgm-lg-k09a-lg",
       "name": "Happy Potato",
       "mall": "The Gardens Mall",
       "floor": "LG",
-      "lot": "LG-K09A",
+      "lot": "",
       "kind": "tenant",
       "categoryId": "25",
       "keywords": [],
@@ -4993,7 +4993,7 @@
     },
     {
       "id": "tgm-lg-k09b-lg-k09b",
-      "name": "Tealive Plus",
+      "name": "Tealive",
       "mall": "The Gardens Mall",
       "floor": "LG",
       "lot": "LG-K09B",
