@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-07T03:26:53.863Z",
+  "updatedAt": "2026-12-08T07:40:36.300Z",
   "mallScope": [
     "Mid Valley Megamall"
   ],
@@ -826,6 +826,18 @@
       "category": "FASHION > Accessories, Bags & Shoes",
       "keywords": [],
       "officialUrl": "https://www.midvalley.com.my/tenant/JESSANNE/6db7fa89-272d-41f3-a8bc-82a2ebfe3b06/SHOP",
+      "dataConfidence": "official-name-lot-category"
+    },
+    {
+      "id": "mvm-jin-hayari-f-085",
+      "name": "Jin Hayari",
+      "mall": "Mid Valley Megamall",
+      "floor": "1",
+      "lot": "F-085",
+      "kind": "tenant",
+      "category": "FASHION > Women Fashion",
+      "keywords": [],
+      "officialUrl": "https://www.midvalley.com.my/tenant/JinHayari/9c5e378b-9577-450f-b6e3-9442b9ea0dd7/SHOP",
       "dataConfidence": "official-name-lot-category"
     },
     {
@@ -6522,18 +6534,6 @@
       "category": "HOMES > Household Appliances",
       "keywords": [],
       "officialUrl": "https://www.midvalley.com.my/tenant/IMAXX/ed40faf7-6786-4f6b-8d29-7a783f31a539/SHOP",
-      "dataConfidence": "official-name-lot-category"
-    },
-    {
-      "id": "mvm-instant-pot-lgc-09",
-      "name": "Instant Pot",
-      "mall": "Mid Valley Megamall",
-      "floor": "LG",
-      "lot": "LGC-09",
-      "kind": "tenant",
-      "category": "HOMES > Household Appliances",
-      "keywords": [],
-      "officialUrl": "https://www.midvalley.com.my/tenant/InstantPot/7d0e002f-a0e0-4192-8d10-952f3096be08/SHOP",
       "dataConfidence": "official-name-lot-category"
     },
     {
