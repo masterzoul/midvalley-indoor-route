@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-11T11:33:45.895Z",
+  "updatedAt": "2026-12-12T11:51:12.353Z",
   "mallScope": [
     "Mid Valley Megamall"
   ],
@@ -1836,15 +1836,15 @@
       "dataConfidence": "official-name-lot-category"
     },
     {
-      "id": "mvm-asterspring-s-031",
-      "name": "AsterSpring",
+      "id": "mvm-asus-s-094",
+      "name": "Asus",
       "mall": "Mid Valley Megamall",
       "floor": "2",
-      "lot": "S-031",
+      "lot": "S-094",
       "kind": "tenant",
-      "category": "BEAUTY & WELLNESS > Beauty & Hair Salon",
+      "category": "IT & PHOTOGRAPHY GADGET > Computers & Gadget Accessories",
       "keywords": [],
-      "officialUrl": "https://www.midvalley.com.my/tenant/AsterSpring/1f63dba8-64ab-4a76-8932-bf5a325612bf/SHOP",
+      "officialUrl": "https://www.midvalley.com.my/tenant/Asus/4047247c-b460-45f7-9d78-a144dddaa1e9/SHOP",
       "dataConfidence": "official-name-lot-category"
     },
     {
