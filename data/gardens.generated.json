@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-14T09:59:19.205Z",
+  "updatedAt": "2026-12-15T16:01:01.527Z",
   "mallScope": [
     "The Gardens Mall"
   ],
@@ -476,11 +476,11 @@
       "dataConfidence": "official-floor-map-coordinate"
     },
     {
-      "id": "tgm-f-235-f-235-235a",
+      "id": "tgm-f-235-1",
       "name": "Jurlique",
       "mall": "The Gardens Mall",
       "floor": "1",
-      "lot": "F-235 & 235A",
+      "lot": "",
       "kind": "tenant",
       "categoryId": "2",
       "keywords": [],
