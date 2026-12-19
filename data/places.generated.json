@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-18T01:29:12.856Z",
+  "updatedAt": "2026-12-19T01:15:28.543Z",
   "mallScope": [
     "Mid Valley Megamall"
   ],
@@ -10,7 +10,7 @@
     "https://www.midvalley.com.my/about/services-facilities/",
     "https://www.midvalley.com.my/locate/parking/index.aspx"
   ],
-  "tenantCount": 559,
+  "tenantCount": 560,
   "places": [
     {
       "id": "mvm-aeon-homes-sports-outdoor-at-3",
@@ -2445,18 +2445,6 @@
       "dataConfidence": "official-name-lot-category"
     },
     {
-      "id": "mvm-my-gadgets-sk-07",
-      "name": "My Gadgets",
-      "mall": "Mid Valley Megamall",
-      "floor": "2",
-      "lot": "SK-07",
-      "kind": "tenant",
-      "category": "IT & PHOTOGRAPHY GADGET > Mobile & Telecommunication",
-      "keywords": [],
-      "officialUrl": "https://www.midvalley.com.my/tenant/MyGadgets/2aecdf30-9a74-4476-b609-f95896de5db7/SHOP",
-      "dataConfidence": "official-name-lot-category"
-    },
-    {
       "id": "mvm-nursing-2",
       "name": "Nursing Room",
       "mall": "Mid Valley Megamall",
@@ -4567,15 +4555,15 @@
       "dataConfidence": "official-name-lot-category"
     },
     {
-      "id": "mvm-chili-s-grill-bar-g-e-011b-012",
-      "name": "Chili's Grill & Bar",
+      "id": "mvm-chili-s-g-e-011b-012",
+      "name": "Chili's",
       "mall": "Mid Valley Megamall",
       "floor": "G",
       "lot": "G(E)-011B & 012",
       "kind": "tenant",
       "category": "",
       "keywords": [],
-      "officialUrl": "https://www.midvalley.com.my/tenant/ChilisGrillBar/0d3a9861-e2ac-4391-ad03-2009f7c404af/SHOP",
+      "officialUrl": "https://www.midvalley.com.my/tenant/Chilis/0d3a9861-e2ac-4391-ad03-2009f7c404af/SHOP",
       "dataConfidence": "official-name-lot-category"
     },
     {
@@ -6980,6 +6968,27 @@
       "dataConfidence": "official-name-lot-category"
     },
     {
+      "id": "mvm-moom-health-lgc-09",
+      "name": "Moom Health",
+      "mall": "Mid Valley Megamall",
+      "floor": "LG",
+      "lot": "LGC-09",
+      "kind": "tenant",
+      "category": "BEAUTY & WELLNESS > Health Food & Supplement HOMES > Household Appliances",
+      "keywords": [
+        "food",
+        "makan",
+        "makanan",
+        "minuman",
+        "restaurant",
+        "restoran",
+        "cafe",
+        "food court"
+      ],
+      "officialUrl": "https://www.midvalley.com.my/tenant/MoomHealth/7d0e002f-a0e0-4192-8d10-952f3096be08/SHOP",
+      "dataConfidence": "official-name-lot-category"
+    },
+    {
       "id": "mvm-my-money-master-lg-040",
       "name": "My Money Master",
       "mall": "Mid Valley Megamall",
@@ -7350,6 +7359,18 @@
       "category": "HOMES IT & PHOTOGRAPHY GADGET > Mobile & Telecommunication",
       "keywords": [],
       "officialUrl": "https://www.midvalley.com.my/tenant/UnifiRakanNiaga/1c08f154-9303-46c2-8e6a-fa3eafecf5d2/SHOP",
+      "dataConfidence": "official-name-lot-category"
+    },
+    {
+      "id": "mvm-uraku-lg-038a",
+      "name": "URAKU",
+      "mall": "Mid Valley Megamall",
+      "floor": "LG",
+      "lot": "LG-038A",
+      "kind": "tenant",
+      "category": "",
+      "keywords": [],
+      "officialUrl": "https://www.midvalley.com.my/tenant/URAKU/94d41546-ad72-451d-ab57-3f1b17ac14a3/SHOP",
       "dataConfidence": "official-name-lot-category"
     },
     {
