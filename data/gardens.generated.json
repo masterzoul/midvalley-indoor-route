@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-21T01:14:25.680Z",
+  "updatedAt": "2026-12-22T03:19:22.556Z",
   "mallScope": [
     "The Gardens Mall"
   ],
@@ -476,21 +476,6 @@
       "dataConfidence": "official-floor-map-coordinate"
     },
     {
-      "id": "tgm-f-235-1",
-      "name": "Jurlique",
-      "mall": "The Gardens Mall",
-      "floor": "1",
-      "lot": "",
-      "kind": "tenant",
-      "categoryId": "2",
-      "keywords": [],
-      "x": 0.3325,
-      "y": 0.5368,
-      "mapSvg": "https://www.thegardensmall.com.my/data/editor/layer-maps/tgm-first-floor-2026-01.svg",
-      "officialUrl": "https://www.thegardensmall.com.my/floor-map",
-      "dataConfidence": "official-floor-map-coordinate"
-    },
-    {
       "id": "tgm-f-215b-f-215b",
       "name": "Kapten Batik",
       "mall": "The Gardens Mall",
@@ -686,6 +671,21 @@
       "keywords": [],
       "x": 0.6233,
       "y": 0.488,
+      "mapSvg": "https://www.thegardensmall.com.my/data/editor/layer-maps/tgm-first-floor-2026-01.svg",
+      "officialUrl": "https://www.thegardensmall.com.my/floor-map",
+      "dataConfidence": "official-floor-map-coordinate"
+    },
+    {
+      "id": "tgm-f-235-f-235",
+      "name": "Neal's Yard Remedies & Jurlique",
+      "mall": "The Gardens Mall",
+      "floor": "1",
+      "lot": "F-235",
+      "kind": "tenant",
+      "categoryId": "2",
+      "keywords": [],
+      "x": 0.3325,
+      "y": 0.5368,
       "mapSvg": "https://www.thegardensmall.com.my/data/editor/layer-maps/tgm-first-floor-2026-01.svg",
       "officialUrl": "https://www.thegardensmall.com.my/floor-map",
       "dataConfidence": "official-floor-map-coordinate"
