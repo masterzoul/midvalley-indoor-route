@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-22T03:19:22.556Z",
+  "updatedAt": "2026-12-23T02:16:30.832Z",
   "mallScope": [
     "The Gardens Mall"
   ],
@@ -2021,11 +2021,11 @@
       "dataConfidence": "official-floor-map-coordinate"
     },
     {
-      "id": "tgm-t-k03-t-k03",
+      "id": "tgm-t-k03-3",
       "name": "Chako Lab",
       "mall": "The Gardens Mall",
       "floor": "3",
-      "lot": "T-K03",
+      "lot": "",
       "kind": "tenant",
       "categoryId": "47",
       "keywords": [],
