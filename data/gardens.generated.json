@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-23T02:16:30.832Z",
+  "updatedAt": "2026-12-24T02:35:53.094Z",
   "mallScope": [
     "The Gardens Mall"
   ],
@@ -3639,7 +3639,7 @@
     },
     {
       "id": "tgm-g-249-g-249",
-      "name": "ZUS Signature Coffee (Coming Soon)",
+      "name": "ZUS Signature Coffee",
       "mall": "The Gardens Mall",
       "floor": "G",
       "lot": "G-249",

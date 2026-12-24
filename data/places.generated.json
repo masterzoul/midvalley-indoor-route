@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sourceMode": "generated",
-  "updatedAt": "2026-12-23T02:16:29.594Z",
+  "updatedAt": "2026-12-24T02:35:51.932Z",
   "mallScope": [
     "Mid Valley Megamall"
   ],
@@ -10,7 +10,7 @@
     "https://www.midvalley.com.my/about/services-facilities/",
     "https://www.midvalley.com.my/locate/parking/index.aspx"
   ],
-  "tenantCount": 560,
+  "tenantCount": 561,
   "places": [
     {
       "id": "mvm-aeon-homes-sports-outdoor-at-3",
@@ -2917,6 +2917,18 @@
       "category": "SUNDRY & SERVICES > Car Accessories",
       "keywords": [],
       "officialUrl": "https://www.midvalley.com.my/tenant/Trapo/28c4957c-f785-417b-8bea-39156e0b7b5c/SHOP",
+      "dataConfidence": "official-name-lot-category"
+    },
+    {
+      "id": "mvm-umobile-s-011",
+      "name": "UMobile",
+      "mall": "Mid Valley Megamall",
+      "floor": "2",
+      "lot": "S-011",
+      "kind": "tenant",
+      "category": "HOMES IT & PHOTOGRAPHY GADGET > Mobile & Telecommunication",
+      "keywords": [],
+      "officialUrl": "https://www.midvalley.com.my/tenant/UMobile/49560a13-00cc-4b3a-abc5-3c9c8d954e7d/SHOP",
       "dataConfidence": "official-name-lot-category"
     },
     {
